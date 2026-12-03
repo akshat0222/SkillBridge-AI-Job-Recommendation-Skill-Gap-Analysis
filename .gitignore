@@ -7,3 +7,5 @@ __pycache__/
 *.docx
 *.pdf
 !samples/*.pdf
+!SkillBridge_Project_Report.docx
+!SkillBridge_Project_Report.pdf
