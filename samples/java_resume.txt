@@ -1,0 +1,21 @@
+Neha Gupta
+neha.gupta@example.com | +91 97000 44556 | github.com/nehag
+
+Summary
+Backend developer with experience building Java microservices.
+
+Skills
+Java, Spring Boot, Hibernate, MySQL, Microservices, REST API, Docker, Git, Jenkins, Linux, Data Structures
+
+Experience
+Software Engineer, FinServe Tech (Jul 2023 - Present)
+- Developed 8 Spring Boot microservices handling 50k daily payment requests
+- Reduced API latency by 40% by adding Redis caching and query indexes
+- Worked on CI pipelines in Jenkins for automated builds
+
+Projects
+Library Management API - Spring Boot and MySQL REST service with role-based access
+Chat Server - multithreaded socket chat server in Java
+
+Education
+B.E. Computer Engineering, 2019 - 2023, CGPA 7.9

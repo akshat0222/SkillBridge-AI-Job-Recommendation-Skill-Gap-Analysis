@@ -1,0 +1,458 @@
+{
+ "cases": {
+  "Data analyst / ML": {
+   "jobs": 231,
+   "relevant": 107,
+   "skills": [
+    "Machine Learning",
+    "Python",
+    "Data Analysis",
+    "SQL",
+    "Data Visualization",
+    "Pandas",
+    "Matplotlib",
+    "scikit-learn",
+    "Excel",
+    "Power BI",
+    "Git",
+    "Flask",
+    "Teamwork",
+    "NumPy",
+    "HTML",
+    "CSS",
+    "Communication"
+   ],
+   "keywords": [
+    "Machine Learning",
+    "Python",
+    "Data Analysis"
+   ],
+   "status": {
+    "Internshala": 40,
+    "Shine": 40,
+    "Freshersworld": 40,
+    "Cutshort": 10,
+    "Remotive": 35,
+    "Arbeitnow": 28,
+    "RemoteOK": 10,
+    "Jobicy": 40,
+    "Himalayas": 40
+   },
+   "pipeline_s": 47.63,
+   "index_build_s": 14.22,
+   "rank_s": 0.01,
+   "clusters": 6,
+   "silhouette": 0.077,
+   "ats": 86,
+   "top": [
+    [
+     "Data Analyst Intern",
+     "Shine",
+     89
+    ],
+    [
+     "Machine Learning Engineering (Noida)",
+     "Shine",
+     87
+    ],
+    [
+     "Data Analytics Associate",
+     "Internshala",
+     86
+    ],
+    [
+     "Data Analyst - Nights",
+     "Shine",
+     81
+    ],
+    [
+     "Data Analyst - Python, SQL, AWS",
+     "Shine",
+     80
+    ]
+   ],
+   "gaps": [
+    [
+     "Tableau",
+     "High",
+     0.211
+    ],
+    [
+     "Data Science",
+     "High",
+     0.105
+    ],
+    [
+     "AWS",
+     "High",
+     0.053
+    ],
+    [
+     "Statistics",
+     "High",
+     0.052
+    ],
+    [
+     "Django",
+     "High",
+     0.045
+    ]
+   ],
+   "TF-IDF only": {
+    "p5": 1.0,
+    "p10": 1.0,
+    "ndcg10": 1.0
+   },
+   "Embedding only": {
+    "p5": 1.0,
+    "p10": 0.9,
+    "ndcg10": 0.931
+   },
+   "Skill overlap only": {
+    "p5": 0.8,
+    "p10": 0.7,
+    "ndcg10": 0.628
+   },
+   "Hybrid (0.5/0.2/0.3)": {
+    "p5": 1.0,
+    "p10": 1.0,
+    "ndcg10": 1.0
+   }
+  },
+  "Web developer": {
+   "jobs": 293,
+   "relevant": 99,
+   "skills": [
+    "REST API",
+    "Redux",
+    "CSS",
+    "Web Development",
+    "TypeScript",
+    "React",
+    "Tailwind CSS",
+    "Node.js",
+    "Express.js",
+    "JavaScript",
+    "HTML",
+    "MongoDB",
+    "Git",
+    "Full Stack Development",
+    "Next.js",
+    "Frontend Development"
+   ],
+   "keywords": [
+    "REST API",
+    "Redux",
+    "CSS"
+   ],
+   "status": {
+    "Internshala": 60,
+    "Shine": 60,
+    "Freshersworld": 57,
+    "Cutshort": "unavailable (TypeError)",
+    "Remotive": 45,
+    "Arbeitnow": 28,
+    "RemoteOK": 5,
+    "Jobicy": 41,
+    "Himalayas": 59
+   },
+   "pipeline_s": 22.45,
+   "index_build_s": 17.98,
+   "rank_s": 0.017,
+   "clusters": 7,
+   "silhouette": 0.089,
+   "ats": 95,
+   "top": [
+    [
+     "React.js Developer with Redux",
+     "Shine",
+     100
+    ],
+    [
+     "Jr. React JS Developer (Ahmedabad)",
+     "Shine",
+     91
+    ],
+    [
+     "Senior Frontend developer",
+     "Shine",
+     91
+    ],
+    [
+     "JavaScript (react.js) developer (Pune)",
+     "Shine",
+     91
+    ],
+    [
+     "UI Developer React.js  Developer",
+     "Shine",
+     90
+    ]
+   ],
+   "gaps": [
+    [
+     "Ruby on Rails",
+     "High",
+     0.097
+    ],
+    [
+     "PostgreSQL",
+     "High",
+     0.048
+    ],
+    [
+     "Docker",
+     "High",
+     0.048
+    ],
+    [
+     "Microservices",
+     "High",
+     0.048
+    ],
+    [
+     "Agile",
+     "High",
+     0.048
+    ],
+    [
+     "Unit Testing",
+     "High",
+     0.047
+    ]
+   ],
+   "TF-IDF only": {
+    "p5": 0.8,
+    "p10": 0.8,
+    "ndcg10": 0.817
+   },
+   "Embedding only": {
+    "p5": 1.0,
+    "p10": 1.0,
+    "ndcg10": 1.0
+   },
+   "Skill overlap only": {
+    "p5": 1.0,
+    "p10": 0.6,
+    "ndcg10": 0.722
+   },
+   "Hybrid (0.5/0.2/0.3)": {
+    "p5": 1.0,
+    "p10": 1.0,
+    "ndcg10": 1.0
+   }
+  },
+  "Java backend": {
+   "jobs": 340,
+   "relevant": 151,
+   "skills": [
+    "Spring Boot",
+    "REST API",
+    "Java",
+    "Microservices",
+    "Hibernate",
+    "MySQL",
+    "Docker",
+    "Jenkins",
+    "Git",
+    "Linux",
+    "Data Structures",
+    "Redis",
+    "Backend Development"
+   ],
+   "keywords": [
+    "Spring Boot",
+    "REST API",
+    "Java"
+   ],
+   "status": {
+    "Internshala": 60,
+    "Shine": 60,
+    "Freshersworld": 58,
+    "Cutshort": 40,
+    "Remotive": 45,
+    "Arbeitnow": 42,
+    "RemoteOK": 13,
+    "Jobicy": 44,
+    "Himalayas": 60
+   },
+   "pipeline_s": 25.84,
+   "index_build_s": 21.67,
+   "rank_s": 0.016,
+   "clusters": 5,
+   "silhouette": 0.076,
+   "ats": 95,
+   "top": [
+    [
+     "Java Spring Boot Backend Engineer",
+     "Shine",
+     100
+    ],
+    [
+     "Java + Spring Boot Developer",
+     "Shine",
+     98
+    ],
+    [
+     "Java/Spring Boot Developer (Pune)",
+     "Shine",
+     96
+    ],
+    [
+     "Java Backend Developer - Spring Boot",
+     "Shine",
+     94
+    ],
+    [
+     "Walk-in Drive  Java Springboot Developer",
+     "Shine",
+     92
+    ]
+   ],
+   "gaps": [
+    [
+     "AWS",
+     "High",
+     0.101
+    ],
+    [
+     "Algorithms",
+     "High",
+     0.091
+    ],
+    [
+     "Apache Kafka",
+     "High",
+     0.09
+    ],
+    [
+     "Python",
+     "High",
+     0.052
+    ],
+    [
+     "DBMS",
+     "High",
+     0.049
+    ],
+    [
+     "CI/CD",
+     "Medium",
+     0.092
+    ]
+   ],
+   "TF-IDF only": {
+    "p5": 1.0,
+    "p10": 1.0,
+    "ndcg10": 1.0
+   },
+   "Embedding only": {
+    "p5": 1.0,
+    "p10": 1.0,
+    "ndcg10": 1.0
+   },
+   "Skill overlap only": {
+    "p5": 1.0,
+    "p10": 1.0,
+    "ndcg10": 1.0
+   },
+   "Hybrid (0.5/0.2/0.3)": {
+    "p5": 1.0,
+    "p10": 1.0,
+    "ndcg10": 1.0
+   }
+  }
+ },
+ "variants": {
+  "TF-IDF only": {
+   "p5": [
+    1.0,
+    0.8,
+    1.0
+   ],
+   "p10": [
+    1.0,
+    0.8,
+    1.0
+   ],
+   "ndcg10": [
+    1.0,
+    0.8165901947515999,
+    1.0
+   ]
+  },
+  "Embedding only": {
+   "p5": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "p10": [
+    0.9,
+    1.0,
+    1.0
+   ],
+   "ndcg10": [
+    0.9305687780632227,
+    1.0,
+    1.0
+   ]
+  },
+  "Skill overlap only": {
+   "p5": [
+    0.8,
+    1.0,
+    1.0
+   ],
+   "p10": [
+    0.7,
+    0.6,
+    1.0
+   ],
+   "ndcg10": [
+    0.6281460426238844,
+    0.7222954974312066,
+    1.0
+   ]
+  },
+  "Hybrid (0.5/0.2/0.3)": {
+   "p5": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "p10": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "ndcg10": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "mean": {
+  "TF-IDF only": {
+   "p5": 0.933,
+   "p10": 0.933,
+   "ndcg10": 0.939
+  },
+  "Embedding only": {
+   "p5": 1.0,
+   "p10": 0.967,
+   "ndcg10": 0.977
+  },
+  "Skill overlap only": {
+   "p5": 0.933,
+   "p10": 0.767,
+   "ndcg10": 0.783
+  },
+  "Hybrid (0.5/0.2/0.3)": {
+   "p5": 1.0,
+   "p10": 1.0,
+   "ndcg10": 1.0
+  }
+ }
+}

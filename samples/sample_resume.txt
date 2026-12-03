@@ -1,0 +1,27 @@
+Priya Verma
+priya.verma@example.com | +91 91234 56789 | linkedin.com/in/priyaverma | github.com/priyaverma
+
+Summary
+Computer science graduate passionate about turning data into decisions. Comfortable across the analytics stack from SQL to dashboards and machine learning models.
+
+Skills
+Python, SQL, Pandas, NumPy, Matplotlib, scikit-learn, Machine Learning, Excel, Power BI, Git, Flask, HTML, CSS, Communication, Teamwork
+
+Experience
+Data Analyst Intern, BrightRetail Pvt Ltd (Jan 2025 - Jun 2025)
+- Built a sales forecasting model in Python with scikit-learn that cut forecast error by 22%
+- Responsible for preparing weekly sales reports in Excel
+- Designed 4 Power BI dashboards used by 30+ store managers
+- Worked on cleaning customer data using Pandas
+
+Projects
+Customer Churn Predictor - Developed a logistic regression and random forest model on 10k telecom records, reaching 86% accuracy; served predictions through a Flask API
+Movie Recommender - Implemented a content-based recommender using TF-IDF and cosine similarity
+Covid Data Dashboard - Visualized state-wise trends with Matplotlib and published insights on GitHub
+
+Education
+B.Tech in Computer Science and Engineering, ABC Institute of Technology, 2021 - 2025, CGPA 8.6
+
+Certifications
+Google Data Analytics Professional Certificate
+Kaggle Learn: Intro to Machine Learning
