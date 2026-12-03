@@ -174,6 +174,7 @@ def dfd1():
     box(ax, 0.5, 66, 13, 6, "Job Seeker", fill="amber", round_=False, size=8.5, bold=True)
     box(ax, 104, 66, 15, 6, "Job Portals", fill="teal", round_=False, size=8.5, bold=True)
     stores = [(26, 44, "D1  Skill taxonomy (skills.json)"), (84, 44, "D2  Job cache (.cache/jobs)"), (96, 18, "D3  Topic syllabus (topics.json)")]
+    stores[2] = (94, 18, stores[2][2])
     for x, y, t in stores:
         ax.plot([x - 11, x + 11], [y + 2.2, y + 2.2], color=NAVY, lw=1)
         ax.plot([x - 11, x + 11], [y - 2.2, y - 2.2], color=NAVY, lw=1)
@@ -193,8 +194,12 @@ def dfd1():
     a((33, 46.5), (38, 52), "", style="<|-|>")
     a((78, 46.5), (72, 52), "", style="<|-|>")
     a((97, 21), (100, 25.5), "")
-    a((100, 38.5), (112, 64), "PDF guide", offset=(4, -2))
-    a((12, 38.5), (6, 65.5), "ATS report", offset=(-4, 0))
+    box(ax, 3, 2, 18, 6, "Job Seeker *", fill="amber", round_=False, size=8.5, bold=True)
+    box(ax, 99, 2, 18, 6, "Job Seeker *", fill="amber", round_=False, size=8.5, bold=True)
+    a((12, 25.5), (12, 8.6), "ATS report", offset=(6, -1))
+    a((106, 25.5), (108, 8.6), "PDF guide", offset=(7, -2))
+    a((79, 8), (98.4, 5), "insights, simulation", offset=(0, 0.5))
+    ax.text(60, 0.2, "* duplicate of the external entity Job Seeker", fontsize=6.5, color=GREY, ha="center")
     save(fig, "dfd1.png")
 
 
@@ -276,7 +281,7 @@ def er():
     ax.text(30, 71, "evaluated against (M:N)", fontsize=6.8)
     rel((69, 70), (98, 70), "")
     ax.text(77, 71, "posted on (N:1)", fontsize=6.8)
-    rel((59.5, 61.6), (59.5, 40), "produces (1:N)")
+    rel((59.5, 58.6), (59.5, 40), "produces (1:N)")
     rel((21, 33), (50, 33), "")
     ax.text(31, 34, "missing (M:N)", fontsize=6.8)
     rel((69, 33), (98, 36), "")
@@ -328,8 +333,8 @@ def class_diagram():
         return x, y, w, h
 
     cls(1, 82, "Portal", ["name, region, homepage", "session"], ["get(url, **params)", "search(keyword, limit)"], fill="teal")
-    ax.text(1, 64.5, "Internshala, Shine, Freshersworld, Cutshort,\nRemotive, Arbeitnow, RemoteOK, Jobicy, Himalayas", fontsize=6.2, color=GREY)
-    arrow(ax, (12, 66.5), (12, 69.6), "", style="-|>", color=GREY)
+    ax.text(1, 61, "9 subclasses:\nInternshala, Shine, Freshersworld,\nCutshort, Remotive, Arbeitnow,\nRemoteOK, Jobicy, Himalayas", fontsize=6.2, color=GREY, va="top")
+    arrow(ax, (12, 62), (12, 67.6), "", style="-|>", color=GREY)
     cls(27, 82, "Job", ["title, company, url, source", "location, salary, experience", "skills[], core[]", "posted, remote"], ["key, text", "to_dict()"])
     cls(53, 82, "Resume", ["raw, clean", "sections{}", "links[], years_experience"], ["word_count"])
     cls(79, 82, "Skill", ["name, category", "days, docs, aliases"], ["is_soft"], fill="teal")
@@ -343,7 +348,7 @@ def class_diagram():
     cls(79, 24, "SkillPlan", ["skill, category, priority", "days, resources[], project"], [])
     cls(103, 24, "Task", ["day_start, day_end", "skill, stage, activity"], [])
     cls(27, 24, "Simulation", ["added[], avg_before/after", "strong_before/after", "changes[]"], ["gain"])
-    links = [((23, 76), (27, 76), "1..* returns"), ((38, 61), (38, 52), "indexes"), ((49, 47), (53, 47), "creates"),
+    links = [((23, 76), (27, 76), "1..*"), ((38, 61), (38, 52), "indexes"), ((49, 47), (53, 47), "creates"),
              ((64, 61), (64, 52), "references"), ((75, 47), (79, 47), "aggregated"), ((90, 69), (90, 52), "is-a gap of"),
              ((75, 18), (79, 18), "1..*"), ((101, 18), (103, 18), "1..*"), ((114, 69), (114, 52), "holds")]
     for p, q, t in links:
@@ -351,7 +356,30 @@ def class_diagram():
     save(fig, "class_diagram.png")
 
 
+def evaluation():
+    import json
+    data = json.loads((OUT.parents[1] / "samples" / "evaluation.json").read_text())["mean"]
+    names = list(data)
+    metrics = [("p5", "Precision@5"), ("p10", "Precision@10"), ("ndcg10", "NDCG@10")]
+    colors = [GREY, BLUE, TEAL]
+    fig, ax = plt.subplots(figsize=(8, 3.8))
+    width = 0.26
+    for i, (key, label) in enumerate(metrics):
+        xs = [n + (i - 1) * width for n in range(len(names))]
+        values = [data[n][key] for n in names]
+        ax.bar(xs, values, width, label=label, color=colors[i])
+        for x, v in zip(xs, values):
+            ax.text(x, v + 0.01, f"{v:.2f}", ha="center", fontsize=7)
+    ax.set_xticks(range(len(names)), names, fontsize=8.5)
+    ax.set_ylim(0.5, 1.08)
+    ax.set_ylabel("Score (mean of 3 resumes)", fontsize=8.5)
+    ax.legend(fontsize=8, ncol=3, loc="lower center", bbox_to_anchor=(0.5, 1.02), frameon=False)
+    for s in ("top", "right"):
+        ax.spines[s].set_visible(False)
+    save(fig, "evaluation.png")
+
+
 if __name__ == "__main__":
-    for f in (architecture, wbs, gantt, pert, dfd0, dfd1, usecase, sequence, er, structure_chart, class_diagram):
+    for f in (architecture, wbs, gantt, pert, dfd0, dfd1, usecase, sequence, er, structure_chart, class_diagram, evaluation):
         f()
     print(sorted(p.name for p in OUT.iterdir()))

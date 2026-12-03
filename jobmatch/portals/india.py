@@ -100,7 +100,8 @@ class Cutshort(Portal):
         script = soup.find("script", id="__NEXT_DATA__")
         if not script:
             return []
-        queries = json.loads(script.text)["props"]["pageProps"]["dehydratedState"]["queries"]
+        page_props = json.loads(script.text).get("props", {}).get("pageProps") or {}
+        queries = (page_props.get("dehydratedState") or {}).get("queries") or []
         raw_jobs = next(
             (q["state"]["data"]["data"]["pageData"]["jobs"] for q in queries
              if isinstance(q.get("state", {}).get("data"), dict)

@@ -69,7 +69,8 @@ class Matcher:
             emb = calibrate(dense[i])
             ratio, matched, missing = skill_overlap(resume_skills, job.skills)
             if ratio is None:
-                score = (w["embedding"] * emb + w["tfidf"] * sparse_scaled[i]) / (w["embedding"] + w["tfidf"])
+                text_weight = w["embedding"] + w["tfidf"]
+                score = (w["embedding"] * emb + w["tfidf"] * sparse_scaled[i]) / text_weight if text_weight else 0.0
             else:
                 score = w["embedding"] * emb + w["tfidf"] * sparse_scaled[i] + w["skills"] * ratio
             results.append(Match(job, float(score), emb, float(sparse_scaled[i]), ratio, matched, missing))
